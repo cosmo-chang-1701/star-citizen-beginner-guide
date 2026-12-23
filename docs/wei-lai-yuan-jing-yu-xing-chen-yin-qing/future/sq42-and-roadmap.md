@@ -14,7 +14,7 @@ icon: timeline
 《42 中隊》是由 CIG 原班人馬打造的單人戰役 3A 級史詩大作，也是克里斯·羅伯茲 (Chris Roberts) 傳奇經典《銀河飛將》的精神正統續作：
 
 - **最高研發優先級與發售時程調整**：SQ42 全部章節已可完整遊玩（Content Complete），目前正處於密集打磨與 Beta 準備階段。為避開《GTA6》上市期間的關注熱潮，官方在 [主席信，Wiki 存檔](https://starcitizen.tools/Comm-Link:Letter_from_the_Chairman_-_2026-08-27) 宣布延期，其後在[發售日預告片](https://www.youtube.com/watch?v=D2PJzlonUYw)公布確切日期：**2027 年 6 月 30 日**（另見 [GamingOnLinux 報導](https://www.gamingonlinux.com/2026/12/squadron-42-gets-a-new-trailer-and-june-2027-release-date/)）。此外，本作已正式開設 [Steam 商店頁面](https://store.steampowered.com/app/4045720/Squadron_42/) 供全球玩家加入願望清單並追蹤發售動態。
-- **技術全面回流 PU**：兩款作品共用 StarEngine 底層引擎與美術資產。包括 Maelstrom 物理破壞、全新 HUD 介面、真實毛髮光影與戰術 AI 行為樹，都是先在 SQ42 打磨，再逐步移植至線上持久宇宙。其中 Maelstrom 在持久宇宙端仍屬 1.0 規劃，並未隨 Alpha 5.0 推出。
+- **技術全面回流 PU**：兩款作品共用星際引擎 (StarEngine) 底層引擎與美術資產。包括 Maelstrom 物理破壞、全新 HUD 介面、真實毛髮光影與戰術 AI 行為樹，都是先在 SQ42 打磨，再逐步移植至線上持久宇宙。其中 Maelstrom 在持久宇宙端仍屬 1.0 規劃，並未隨 Alpha 5.0 推出。
 
 ---
 
