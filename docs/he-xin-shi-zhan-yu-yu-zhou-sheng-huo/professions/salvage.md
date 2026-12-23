@@ -15,10 +15,10 @@ icon: recycle
 
 | 聲望等級 | 可承接目標規模 | 代表目標船型 |
 | :--- | :--- | :--- |
-| **中立 (Neutral)** | 輕型/偵察殘骸 | Aegis Gladius、Anvil Arrow、Drake Cutter |
-| **初級承包商 (Jr. Contractor)** | 中型多功能艦 | RSI Zeus Mk II、Aegis Sabre、MISC Freelancer |
-| **正式承包商 (Contractor)** | 重型砲艇與護衛艦 | RSI Constellation、Aegis Retaliator、Drake Corsair |
-| **資深/精銳承包商 (Senior/Elite)** | 次主力艦與巨型工業船 | Aegis Hammerhead、MISC Starfarer、Drake Caterpillar |
+| **中立 (Neutral)** | 輕型/偵察殘骸 | 聖盾 短劍 (Aegis Gladius)、鐵砧 箭矢 (Anvil Arrow)、德雷克 小刀 (Drake Cutter) |
+| **初級承包商 (Jr. Contractor)** | 中型多功能艦 | 羅伯茲太空工業 宙斯 Mk II (RSI Zeus Mk II)、聖盾動力 軍刀 (Aegis Sabre)、武藏 自由槍騎兵 (MISC Freelancer) |
+| **正式承包商 (Contractor)** | 重型砲艇與護衛艦 | 羅伯茲太空工業 星座 (RSI Constellation)、聖盾動力 報復者 (Aegis Retaliator)、德雷克 海盜船 (Drake Corsair) |
+| **資深/精銳承包商 (Senior/Elite)** | 次主力艦與巨型工業船 | 聖盾動力 錘頭鯊 (Aegis Hammerhead)、武藏 星際遠航者 (MISC Starfarer)、德雷克 毛蟲 (Drake Caterpillar) |
 
 Alpha 5.0 起，打撈也是合約板與公會合約的任務類型之一。上表的聲望等級整理自 5.0 之前，實際門檻請以遊戲內顯示為準。
 
