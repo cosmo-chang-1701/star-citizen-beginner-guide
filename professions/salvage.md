@@ -20,6 +20,8 @@ icon: recycle
 | **正式承包商 (Contractor)** | 重型砲艇與護衛艦 | RSI Constellation、Aegis Retaliator、Drake Corsair |
 | **資深/精銳承包商 (Senior/Elite)** | 次主力艦與巨型工業船 | Aegis Hammerhead、MISC Starfarer、Drake Caterpillar |
 
+Alpha 5.0 起，打撈也是合約板與公會合約的任務類型之一。上表的聲望等級整理自 5.0 之前，實際門檻請以遊戲內顯示為準。
+
 {% hint style="info" %}
 **關鍵藍圖收益**：千萬不要只做常規花錢買點位的殘骸任務！請務必完成初期的**「交付合約 (Turn-in Contracts)」**，這是取得高階**打撈雷射頭模組藍圖 (Salvage Module Blueprints)** 的唯一穩定管道。
 {% endhint %}
@@ -43,7 +45,7 @@ icon: recycle
 {% step %}
 ### 鎖定殘骸與抵達作業區
 
-在 mobiGlas 的 Contract Manager 接受 Adagio Holdings 的打撈合約，躍遷至指定深空或廢棄衛星座標。優先鎖定高聲望、高完整度的廢棄軍用船隻。
+在 mobiGlas 的 Contract Manager 接受 Adagio Holdings 的打撈合約，躍遷至指定深空或廢棄衛星座標。優先鎖定高聲望、高完整度的廢棄軍用船隻。Alpha 5.0 上線初期，有第三方彙整的玩家回報指出部分打撈任務會重複同一地點；遇到時可先放棄並改接其他合約。
 {% endstep %}
 
 {% step %}
