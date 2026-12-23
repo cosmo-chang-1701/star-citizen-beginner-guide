@@ -7,6 +7,17 @@ icon: microchip
 
 在所有步驟開始之前，最現實的問題是：你的電腦能應付這個被稱為「硬體殺手」的遊戲嗎？老實說，《星際公民》對硬體的要求非常高。官方網站上的「最低需求」僅僅代表「能打開遊戲」，離「順暢遊玩」還有很長一段距離。
 
+## 官方系統需求對照
+
+下表取自[官方系統需求頁](https://support.robertsspaceindustries.com/hc/en-us/articles/360042417374-Star-Citizen-Minimum-System-Requirements)（最後編輯於 2026 年 9 月 23 日，早於 Alpha 5.0）。目前未見官方宣布因 5.0 提高需求，也沒有官方的 5.0 效能基準數據。
+
+| 項目 | 最低 | 建議 |
+| :--- | :--- | :--- |
+| **CPU** | 四核 Intel i7 Haswell 或 AMD Excavator 以上（需 AVX、AVX2、FMA3） | 四至八核 Intel i7 Haswell 或 AMD Ryzen 5 以上 |
+| **GPU** | DirectX 11.1、4 GB VRAM、支援 Vulkan 1.2 | DirectX 12、8 GB VRAM |
+| **記憶體** | 16 GB | 32 GB |
+| **儲存** | 150 GB 以上 SSD | 150 GB 以上 SSD |
+
 以下是我們根據大量社群玩家的實測經驗，為你整理的 2026 年新手入門標準。
 
 ---
@@ -17,7 +28,7 @@ icon: microchip
 
 - **要求門檻：** **官方強制性要求，傳統硬碟 (HDD) 已不被支援。**
 - **技術原因：** 《星際公民》採用全實體資料串流技術 (Object Container Streaming)，遊戲過程中會即時讀取海量模型與高解析材質。若安裝在傳統機械硬碟 (HDD) 上，會引發毀滅性的卡頓、貼圖消失（如掉入地底太空深淵）甚至直接崩潰。
-- **配置建議：** 必須安裝於 SSD 上，遊戲本體加更新需預留至少 150GB 可用空間。強烈建議選用 **NVMe M.2 SSD**，其高速讀取通道對於 2026 年版本（如 Alpha 4.x）至關重要。
+- **配置建議：** 必須安裝於 SSD 上，遊戲本體加更新需預留至少 150GB 可用空間。強烈建議選用 **NVMe M.2 SSD**，其高速讀取通道對於 2026 年版本（如 Alpha 5.0）至關重要。
 
 ### 記憶體 RAM（32GB 流暢基準）
 
@@ -37,7 +48,7 @@ icon: microchip
 
 ### 顯示卡 GPU 與 Vulkan API
 
-- **驅動與 API：** 顯示卡必須支援 **Vulkan 1.2** 與 DirectX 12。
+- **驅動與 API：** 官方最低需求為支援 **DirectX 11.1** 與 **Vulkan 1.2** 的顯示卡，建議配備則為 DirectX 12。
 - **顯示卡建議：** 建議配備至少 **12GB VRAM** 的顯示卡以應付複雜場景材質。若在 1440p 或 4K 解析度下游玩，RTX 4070、RTX 50 系列或 AMD RX 7900 GRE 是理想選擇。
 
 ### 記憶體超頻 XMP / EXPO
@@ -53,7 +64,7 @@ icon: microchip
 - **品質 (Quality)：** **High** 或 **Very High**（善用 GPU 渲染分擔）。
 - **星球體積雲 (Planet Volumetric Clouds)：** 效能殺手！建議設為 **Medium** 或直接關閉 **Off**。
 - **畫面升級技術 (Upscaling)：** 提升幀率的核心法寶。NVIDIA 顯示卡開啟 `DLSS 3.5+`，AMD/Intel 開啟 `FSR 3+` 或 `XeSS`，建議模式選擇 **Quality**。
-- **繪圖 API (Graphics API)：** 選擇 **Vulkan**，能大幅釋放多核心 CPU 性能。
+- **繪圖 API (Graphics API)：** 可優先嘗試 **Vulkan**，以善用多核心 CPU。但 Alpha 5.0 的[官方已知問題](https://support.robertsspaceindustries.com/hc/en-us/articles/360056254754)指出，部分 Vulkan 使用者會嚴重掉幀（有回報低至 10 FPS）。遇到時請降低解析度、更新顯示卡驅動，或改用 **DirectX**。
 
 ### 驅動程式與系統層級調優
 
