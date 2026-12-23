@@ -1,6 +1,6 @@
 ---
 description: 第五章導覽：各版本更新重點解析，涵蓋新內容、系統改版與限時活動獎勵。
-icon: trophy
+icon: clock-rotate-left
 ---
 
 # 第五章：與時俱進 - 版本更新編年史
