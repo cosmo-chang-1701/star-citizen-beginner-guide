@@ -35,7 +35,7 @@ icon: kit-medical
 | 醫療床等級 | 代表設施與載具 | 核心功能與有效救援半徑 |
 | :--- | :--- | :--- |
 | **Tier 3 (輕度急救)** | Cutlass Red、RSI Ursa Medivac | 治療輕微傷勢，重生半徑受限（約 20 公里以內）。 |
-| **Tier 2 (重度診療)** | RSI Apollo、Anvil Carrack 醫療艙、Anvil HM6 Auxilia（Alpha 5.0 新增的雙人八輪支援車） | 治療中重度創傷，提供廣域重生能力（約 50 公里以內）。HM6 Auxilia 的重生範圍尚無資料。 |
+| **Tier 2 (重度診療)** | 羅伯茲太空工業 阿波羅 (RSI Apollo)、鐵砧 克拉克 (Anvil Carrack) 醫療艙、鐵砧 HM6 奧克西利亞 (Anvil HM6 Auxilia)（Alpha 5.0 新增的雙人八輪支援車） | 治療中重度創傷，提供廣域重生能力（約 50 公里以內）。HM6 Auxilia 的重生範圍尚無資料。 |
 | **Tier 1 (全科醫院)** | 主城大醫院、軌道空間站醫療診所 | 治療最高危致命傷，**全宇宙無限距離穩定重生點**。 |
 
 {% hint style="warning" %}

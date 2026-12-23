@@ -27,7 +27,7 @@ icon: server
 
 ## 星際引擎 (StarEngine) 革命性進化
 
-StarEngine 有兩項重大技術方向。其中 Maelstrom 依社群 Wiki 整理的規劃仍屬 1.0 內容，請勿視為 Alpha 5.0 已推出的功能：
+星際引擎 (StarEngine) 有兩項重大技術方向。其中 Maelstrom 依社群 Wiki 整理的規劃仍屬 1.0 內容，請勿視為 Alpha 5.0 已推出的功能：
 
 ### Maelstrom 物理破壞系統（1.0 規劃）
 
