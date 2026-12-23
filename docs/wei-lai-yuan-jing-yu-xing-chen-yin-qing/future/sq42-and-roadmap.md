@@ -13,8 +13,8 @@ icon: timeline
 
 《42 中隊》是由 CIG 原班人馬打造的單人戰役 3A 級史詩大作，也是克里斯·羅伯茲 (Chris Roberts) 傳奇經典《銀河飛將》的精神正統續作：
 
-- **最高研發優先級與發售時程調整**：SQ42 全部章節已可完整遊玩（Content Complete），目前正處於密集打磨與 Beta 準備階段。為確保作品達到最高 3A 品質水準，官方在 [Letter from the Chairman](https://robertsspaceindustries.com/en/comm-link/transmission/20960-Letter-From-The-Chairman) 正式宣布將發售時程調整至 **2027 年第二季 (2027 Q2)**。此外，本作已正式開設 [Steam 商店頁面](https://store.steampowered.com/app/4045720/Squadron_42/) 供全球玩家加入願望清單並追蹤發售動態。
-- **技術全面回流 PU**：兩款作品共用 StarEngine 底層引擎與美術資產。包括 Maelstrom 物理破壞、全新 HUD 介面、真實毛髮光影與戰術 AI 行為樹，都是在 SQ42 完成精工打磨後，無縫移植至線上持久宇宙中。
+- **最高研發優先級與發售時程調整**：SQ42 全部章節已可完整遊玩（Content Complete），目前正處於密集打磨與 Beta 準備階段。為避開《GTA6》上市期間的關注熱潮，官方在 [主席信，Wiki 存檔](https://starcitizen.tools/Comm-Link:Letter_from_the_Chairman_-_2026-08-27) 宣布延期，其後在[發售日預告片](https://www.youtube.com/watch?v=D2PJzlonUYw)公布確切日期：**2027 年 6 月 30 日**（另見 [GamingOnLinux 報導](https://www.gamingonlinux.com/2026/12/squadron-42-gets-a-new-trailer-and-june-2027-release-date/)）。此外，本作已正式開設 [Steam 商店頁面](https://store.steampowered.com/app/4045720/Squadron_42/) 供全球玩家加入願望清單並追蹤發售動態。
+- **技術全面回流 PU**：兩款作品共用 StarEngine 底層引擎與美術資產。包括 Maelstrom 物理破壞、全新 HUD 介面、真實毛髮光影與戰術 AI 行為樹，都是先在 SQ42 打磨，再逐步移植至線上持久宇宙。其中 Maelstrom 在持久宇宙端仍屬 1.0 規劃，並未隨 Alpha 5.0 推出。
 
 ---
 
@@ -29,14 +29,16 @@ icon: timeline
 
 ## 邁向正式版的預期時間線
 
-綜合官方公開進度與業界分析，未來的核心里程碑如下：
+以下依官方公開資訊與社群 Wiki 整理，並區分已上線、暫定與規劃中的項目：
 
-1. **Alpha 4.8 ~ 4.10 週期**：全面實裝戰術打擊群任務、後勤 2.0、跳躍點無縫通行與藍圖長期保存。
-2. **2027 年 Q2**：**《42 中隊》全球正式發售**（官方延期時程詳見 [Letter from the Chairman](https://robertsspaceindustries.com/en/comm-link/transmission/20960-Letter-From-The-Chairman)），以好萊塢級單人戰役向全球玩家證明技術交付實力。
-3. **2027 年底 ~ 2028 年**：**《星際公民 1.0》正式商業上線**，在單人戰役奠定口碑與驗證底層技術後終結刪檔，進入可持續運營的全新紀元。
+1. **Alpha 4.8 ~ 4.10（已上線）**：2026 年陸續推出的版本週期，重點包括戰術打擊群任務與後勤系統。
+2. **Alpha 5.0「New Horizons」（2026 年 12 月 18 日已上線）**：首顆 Genesis 行星尼克斯 I、合約板與公會聲望、DGS 行星分割與戰鬥數值改版。
+3. **Alpha 5.1（暫定，約 2027 年第一季）**：尼克斯 II、尼克斯 III 與科學公會任務包等。所有項目都標示為 Tentative，可能變動（[官方 Roadmap Roundup](https://robertsspaceindustries.com/spectrum/community/SC/forum/3/thread/roadmap-roundup-december-2-2026)）。
+4. **2027 年 6 月 30 日**：**《42 中隊》全球正式發售**。
+5. **《星際公民 1.0》（日期未定）**：目前沒有官方發布日期。CIG 主席表示，完成《42 中隊》後，多數開發人力才能集中到 1.0（[主席信，Wiki 存檔](https://starcitizen.tools/Comm-Link:Letter_from_the_Chairman_-_2026-08-27)）。
 
 {% hint style="info" %}
-《42 中隊》由原先目標調整至 2027 年 Q2 發售，體現了團隊對旗艦 3A 單人戰役品質的極致苛求。其成功上市將是重塑全球市場信心的關鍵一戰，其磅礡的口碑將為隨後登場的《星際公民 1.0》奠定堅實的玩家基礎。官方詳細進度公告請參閱 [Letter from the Chairman](https://robertsspaceindustries.com/en/comm-link/transmission/20960-Letter-From-The-Chairman)。
+《42 中隊》歷經延期後，發售日定為 2027 年 6 月 30 日。其成功上市將是重塑全球市場信心的關鍵一戰，其磅礡的口碑將為隨後登場的《星際公民 1.0》奠定堅實的玩家基礎。延期說明請參閱 [主席信，Wiki 存檔](https://starcitizen.tools/Comm-Link:Letter_from_the_Chairman_-_2026-08-27)。
 {% endhint %}
 
 ---
