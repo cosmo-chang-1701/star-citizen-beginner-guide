@@ -18,6 +18,7 @@ icon: bookmark
 - **[3D 互動全息星圖 (Ark Starmap)](https://robertsspaceindustries.com/en/starmap)**：官方打造的三維星系導覽工具，收錄已知宇宙各大恆星系、跳躍點與殖民歷史。
 - **[新公民引導導師系統 (Guide System)](https://robertsspaceindustries.com/spectrum/guide)**：官方志願者配對機制，能為新玩家媒合經驗豐富的資深老兵，進行遊戲內一對一語音帶飛教學。
 - **[問題回報中心 (Issue Council)](https://issue-council.robertsspaceindustries.com/)**：遇到任何機制異常或遊戲 Bug，可在這裡搜尋既有條目共同貢獻覆核 (Reproduce)，直接推動 CIG 工程師排查修復。
+- **[Telemetry 與 StarDeck](https://robertsspaceindustries.com/en/comm-link/transmission/21473-Introducing-Telemetry-StarDeck)**：官方與 Alpha 5.0 同期推出，讓外部應用程式讀取遊戲即時資料。
 
 ---
 
