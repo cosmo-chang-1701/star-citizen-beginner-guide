@@ -35,7 +35,7 @@ icon: kit-medical
 | 醫療床等級 | 代表設施與載具 | 核心功能與有效救援半徑 |
 | :--- | :--- | :--- |
 | **Tier 3 (輕度急救)** | Cutlass Red、RSI Ursa Medivac | 治療輕微傷勢，重生半徑受限（約 20 公里以內）。 |
-| **Tier 2 (重度診療)** | RSI Apollo、Anvil Carrack 醫療艙 | 治療中重度創傷，提供廣域重生能力（約 50 公里以內）。 |
+| **Tier 2 (重度診療)** | RSI Apollo、Anvil Carrack 醫療艙、Anvil HM6 Auxilia（Alpha 5.0 新增的雙人八輪支援車） | 治療中重度創傷，提供廣域重生能力（約 50 公里以內）。HM6 Auxilia 的重生範圍尚無資料。 |
 | **Tier 1 (全科醫院)** | 主城大醫院、軌道空間站醫療診所 | 治療最高危致命傷，**全宇宙無限距離穩定重生點**。 |
 
 {% hint style="warning" %}
@@ -60,6 +60,10 @@ icon: kit-medical
 **項目報廢 (Item Bricking) 機制**：一旦你申請理賠領取了新船，原先留在太空港外或殘骸中的舊船組件將進入短暫報廢計時，倒數完畢後該組件將永久失效鎖定，無法拆卸轉賣，以維護經濟體系平衡。
 {% endhint %}
 
+{% hint style="info" %}
+**理賠功能的後續改良尚未推出**：原訂的裝備配置回復改良（限時理賠、加急費、貨運電梯領取等）未隨 Alpha 5.0 推出，上述 Base Claim／Custom Claim 說明不受影響。該路線圖項目已於 2026 年 11 月 4 日從官方路線圖的 Release View 撤下，目前未見新時程（[官方 Roadmap Roundup](https://robertsspaceindustries.com/spectrum/community/SC/forum/3/thread/roadmap-roundup-november-4-2026)）。
+{% endhint %}
+
 ---
 
 ## 降低生存損失之黃金法則
@@ -67,6 +71,7 @@ icon: kit-medical
 - **空間站重生綁定**：將印記固定於各大行星軌道站（如 Port Tressler、Everus Harbor），大幅減少通勤冤枉路。
 - **隨手保存 Snapshot**：改動任何一顆發電機或雷射砲，第一時間存檔備份。
 - **隨行收屍導航**：身亡後 HUD 會短暫標記個人屍體座標，駕駛快艇儘速返回即可撿回全套個人護甲與隨身武器。
+- **登出前入庫**：Alpha 5.0 的官方已知問題提到，登出時手持的物品可能消失或被送回住所。離線前，請先把貴重裝備存入倉庫。
 
 ---
 

@@ -13,10 +13,11 @@ mobiGlas 介面下方有一排圖標，讓我們來認識幾個最常用的：
 
 - **車輛裝備管理器 (Vehicle Loadout Manager - 飛船圖標)：** 在這裡，你可以更換你飛船上的武器、護盾、引擎等零件。**注意：** 如果你停靠在大型旗艦（如 Idris 或 Polaris）的機庫內，也可以在這裡直接進行加油、修理與補彈。
 
-- **合約管理器 (Contract Manager - 文件夾圖標)：** **這是你的「任務大廳」**。你所有能接的工作都在這裡。包含公開的 General 任務與私人的 Personal 任務。
+- **合約管理器 (Contract Manager - 文件夾圖標)：** **這是你的「任務大廳」**。你可以在這裡接取公開的 General 任務與私人的 Personal 任務。Alpha 5.0 起，各地另設**合約板 (Contract Boards)**：在地工作的 **Personal Contracts**，以及公會大廳 (Guild Halls) 內依公會階級分級的 **Career Contracts**。
 
 - **星圖 (Starmap - 鑽石圖標)：** **這是你的導航系統**。按下 `F2` 可以直接打開它。
   - **操作技巧：** `滑鼠滾輪` 縮放，`按住滑鼠右鍵` 平移，`按住滑鼠左鍵` 旋轉。
   - **設定航線：** 在星圖上找到目的地，左鍵雙擊後點擊「Set Route」。
+  - **追蹤合約：** Alpha 5.0 起，可直接在星圖上追蹤或取消追蹤合約。
 
 更多快捷鍵請參考：**[附錄 A：快捷鍵小抄](../appendix/keybindings.md)**。
