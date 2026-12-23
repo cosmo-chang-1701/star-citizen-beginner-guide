@@ -45,9 +45,9 @@ Albertson 家族礦站才剛開始輪班，剜度襲擊者便毫無預警地來�
 
 隨著可怕的剜度攻擊趨勢進入第二年，數名管理委員會成員在上個月的會議中主張，現在是時候請求 UEE 海軍協助確保星系安全了。
 
-<!-- While Executive Allard has commented that no options are off the table when it comes to ensuring Levski's future, senior committee member Threan Basque Hobbos has made it clear that any UEE intervention would be staunchly opposed, commenting: -->
+<!-- While Executive Allard has commented that no options are off the table when it comes to ensuring Levski's future, senior committee member Thorean Basque has made it clear that any UEE intervention would be staunchly opposed, commenting: -->
 
-雖然執行官 Allard 評論道，為了確保列夫斯基的未來，不排除任何選項，但資深委員會成員 Threan Basque Hobbos 已明確表示，將堅決反對任何 UEE 的干預，並評論道：
+雖然執行官 Allard 評論道，為了確保列夫斯基的未來，不排除任何選項，但資深委員會成員 Thorean Basque 已明確表示，將堅決反對任何 UEE 的干預，並評論道：
 
 <!-- > "If our ideals cannot stand firm in the face of mortal danger, then what are they worth?" -->
 
