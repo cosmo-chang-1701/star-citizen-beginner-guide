@@ -122,7 +122,7 @@ flowchart LR
   1. **動態生命週期管理 (Dynamic Lifecycle Management)**：系統即時監控各區域的玩家動態。當某個區域完全沒有玩家（例如無人探索的偏遠小行星帶）時，負責該區域的 DGS 會被**自動關閉銷毀 (Scale to Zero)**。
   2. **全域伺服器池 (Dynamic Server Pool)**：被釋放的運算資源立即回流至全域伺服器資源池中。當偵測到某個區域湧入大量玩家時，中央編排器能立即從資源池喚醒新節點，並指派至負載集中的熱點區域。
   3. **動態節點轉移與整合**：相較於完全自由變動的微邊界，QDSM 採用按需動態綁定預製節點與自動資源調度的混合模式，大幅降低了全動態網格的算法複雜度，同時解決了靜態網格資源浪費與單點過載的痛點。
-- **Alpha 5.0 進展：行星分割 (DGS Planet Subdivision)**：單一 DGS 不再負責整顆星球，系統依實體的聚集情況劃分區域，再分配給可用的伺服器。測試公告稱之為 Intraplanetary Server Meshing，由尼克斯 I 首先採用。
+- **Alpha 5.0 進展：行星分割 (DGS Planet Subdivision)**：單一 DGS 不再負責整顆星球，系統依實體的聚集情況劃分區域，再分配給可用的伺服器。測試公告稱之為 Intraplanetary Server Meshing，由尼克斯 I 首先採用。官方是否將其歸類為 QDSM，目前資料未明確說明。
 
 #### 第三階段：動態伺服器網格化 (Dynamic Server Meshing, DSM) - 終極目標
 
