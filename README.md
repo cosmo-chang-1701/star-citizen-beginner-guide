@@ -5,7 +5,7 @@
 > 本手冊由資深社群老鳥共同編撰，旨在為新進公民提供最系統化、最實用的起步與生存指引，讓你少走彎路，直接享受浩瀚宇宙的純粹樂趣。
 
 <p align="left">
-  <a href="https://robertsspaceindustries.com"><img src="https://img.shields.io/badge/Star%20Citizen-Alpha%204.x-0e8a16.svg?logo=spacex&logoColor=white" alt="Star Citizen Alpha 4.x" /></a>
+  <a href="https://robertsspaceindustries.com"><img src="https://img.shields.io/badge/Star%20Citizen-Alpha%205.0-0e8a16.svg?logo=spacex&logoColor=white" alt="Star Citizen Alpha 5.0" /></a>
   <a href="https://star-netrunners.gitbook.io/star-citizen-beginners-guide/"><img src="https://img.shields.io/badge/GitBook-Read%20Online-3884ff.svg?logo=gitbook&logoColor=white" alt="GitBook Docs" /></a>
   <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg" alt="License: CC BY-NC-SA 4.0" /></a>
   <a href="https://discord.gg/2H8X3dq83n"><img src="https://img.shields.io/badge/Discord-Star%20Netrunners-5865F2.svg?logo=discord&logoColor=white" alt="Discord Star Netrunners" /></a>
@@ -42,7 +42,7 @@
 ## ✨ 本指南核心特色
 
 - 🧭 **系統化新手進階**：精心規劃「第一週 7 天探索藍圖」，從選購遊戲包、硬體調校到開船出港循序漸進。
-- ⚡ **緊貼現代版本機制**：完整收錄 Alpha 4.x 現代架構（貨運電梯與物流體系、工程模式、伺服器網格化技術解析）。
+- ⚡ **緊貼現代版本機制**：內容更新至 Alpha 5.0（合約板與公會聲望、貨運電梯與物流體系、工程模式、伺服器網格化技術解析）。
 - 🚑 **深度生存與應急手冊**：醫療救援等級、犯罪值清除、克萊舍爾勞教所服刑與脫逃指引、極端氣候防護。
 - 🛠️ **全套隨身工具箱**：精選必備按鍵對照表、常用外部輔助網站（Erkul 裝配、UEX 貨運）、錯誤代碼速查。
 - 💻 **Docs-as-Code 品質保證**：全書採用嚴格的語意架構，具備自動化連結與格式校驗工作流，確保連結與內容零死角。
@@ -62,7 +62,7 @@
 - **Day 4：宇宙生存法則**
   - 學會維持飢餓值與口渴值、認識 Tier 1-3 創傷急救與隨身醫療筆用法、避免觸犯 UEE 法律與被通緝。
 - **Day 5：賺取第一桶金**
-  - 體驗貨運電梯物流搬運、接取入門傭兵或賞金任務、嘗試手持牽引光束與船艦打撈採礦。
+  - 體驗貨運電梯物流搬運、從 mobiGlas 或各地合約板接取入門任務、嘗試手持牽引光束與船艦打撈採礦。
 - **Day 6：熟練與裝備升級**
   - 利用 Erkul 規劃飛船配備升級（更快的量子引擎、更厚的護盾），熟悉常用快捷鍵。
 - **Day 7：踏入深空與結伴同行**
@@ -81,7 +81,7 @@
 | **[第二章：初醒與首次飛行](first-steps/README.md)** | 肢體互動、mobiGlas 超級手環、城市通勤、量子跳躍 | 剛登入遊戲首日玩家 |
 | **[第三章：宇宙職業全覽](professions/README.md)** | 貨運物流、傭兵賞金、採礦工業、船骸打撈、深空加油 | 想賺取 aUEC 累積財富者 |
 | **[第四章：宇宙生存法則](survival-guide/README.md)** | 醫療等級與重生印記、犯罪系統與通緝、極端環境求生 | 追求高生存率的拓荒者 |
-| **[第五章：版本活動編年史](special-events/README.md)** | 圍攻奧里森、戰術打擊、製造物流、防重置 (Wipe-Immune) 獎勵 | 挑戰高難度陣營戰鬥者 |
+| **[第五章：版本活動編年史](special-events/README.md)** | Alpha 5.0 新視野、圍攻奧里森、戰術打擊、製造物流、防重置 (Wipe-Immune) 獎勵 | 挑戰高難度陣營戰鬥者 |
 | **[第六章：未來願景與宏圖](future/README.md)** | 1.0 正式版藍圖、伺服器網格化、Quanta 經濟、SQ42 進展 | 關心底層技術與未來發展者 |
 | **[附錄：工具箱與資料庫](appendix/README.md)** | 快捷鍵小抄、外部輔助神器、錯誤代碼排除、各版本歷史新聞 | 日常飛行必備隨身手冊 |
 

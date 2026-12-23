@@ -35,6 +35,7 @@
 ## ⚡ 進階活動與未來展望
 
 * [第五章：深入進階 - 版本活動編年史](jin-jie-huo-dong-yu-wei-lai-zhan-wang/special-events/README.md)
+  * [Alpha 5.0.0：新視野 (New Horizons)](jin-jie-huo-dong-yu-wei-lai-zhan-wang/special-events/alpha-5-0-0-new-horizons.md)
   * [Alpha 4.10.3：尼克斯剜度侵略與 IAE 2956 (Vanduul Incursion & IAE 2956)](jin-jie-huo-dong-yu-wei-lai-zhan-wang/special-events/alpha-4-10-3-vanduul-incursion-and-iae.md)
   * [Alpha 4.10.2：RSI 探索月 (RSI Discovery Month)](jin-jie-huo-dong-yu-wei-lai-zhan-wang/special-events/alpha-4-10-2-rsi-discovery-month.md)
   * [Alpha 4.10.1：奧里森救濟 (Orison Relief Support)](jin-jie-huo-dong-yu-wei-lai-zhan-wang/special-events/alpha-4-10-1-orison-relief.md)
