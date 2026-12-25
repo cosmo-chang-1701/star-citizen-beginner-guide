@@ -13,7 +13,7 @@ icon: layer-group
 
 ### 《星際公民》持久宇宙 (Persistent Universe, PU)
 
-{% embed url="https://www.youtube.com/watch?v=CDf0-rt7tX0" %}
+{% embed url="https://www.youtube.com/watch?v=TTbwaB1udaI" %}
 
 - **核心本質**：這就是大眾通常所指的《星際公民》本體，是一個大型多人線上 (MMO) 沙盒世界。
 - **遊玩體驗**：在無接縫的星系中，你將與成千上萬的真實玩家共處同一個宇宙。PU 提供極高自由度的專業發展路徑：你可以駕駛重裝貨船進行跨星系貿易、參與地下幫派的賞金獵殺、組建深空採礦船隊，或在無人管轄的危險星域經營後勤加油站。這是一個完全由玩家行為、社群公會與星系動態經濟共同驅動的世界。
@@ -25,7 +25,7 @@ icon: layer-group
 
 ### 《42 中隊》單人史詩戰役 (Squadron 42, SQ42)
 
-{% embed url="https://www.youtube.com/watch?v=i4rVtLAenmk" %}
+{% embed url="https://www.youtube.com/watch?v=D2PJzlonUYw" %}
 
 - **核心本質**：這是一款完全獨立的 3A 級單人劇情戰役遊戲，舞台同樣設定在《星際公民》的世界觀體系中。
 - **遊玩體驗**：玩家將扮演一名 UEE 地球帝國海軍的新兵，被派往邊境星系加入傳奇的第 42 戰鬥機中隊，親身經歷一場波瀾壯闊的星際史詩戰役。遊戲邀請了包括馬克·漢米爾 (Mark Hamill)、蓋瑞·歐德曼 (Gary Oldman)、吉蓮·安德森 (Gillian Anderson) 等好萊塢頂級巨星進行動作捕捉與配音，被視為經典《銀河飛將》(Wing Commander) 的終極精神續作。
